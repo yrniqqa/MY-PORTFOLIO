@@ -48,7 +48,7 @@ export default function Contact() {
   return (
     <div className="page-enter">
       <Helmet>
-        <title>Contact — Hagenimana Abraham</title>
+        <title>Contact ï¿½ Hagenimana Abraham</title>
         <meta name="description" content="Get in touch with Hagenimana Abraham." />
       </Helmet>
 

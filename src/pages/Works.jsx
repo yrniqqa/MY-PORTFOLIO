@@ -17,7 +17,7 @@ export default function Works() {
   return (
     <div className="page-enter">
       <Helmet>
-        <title>Works — Hagenimana Abraham</title>
+        <title>Works ï¿½ Hagenimana Abraham</title>
         <meta name="description" content="Projects and work by Hagenimana Abraham." />
       </Helmet>
       <h1 className="text-2xl font-bold text-gray-900 dark:text-white mb-8">Work</h1>

@@ -41,7 +41,7 @@ export default function BlogPost() {
   return (
     <div className="page-enter">
       <Helmet>
-        <title>{post.title} — Hagenimana Abraham</title>
+        <title>{post.title} ï¿½ Hagenimana Abraham</title>
         <meta name="description" content={post.content?.slice(0, 150)} />
       </Helmet>
 
@@ -53,9 +53,9 @@ export default function BlogPost() {
 
       <div className="flex items-center gap-3 mb-8 text-xs text-gray-400 dark:text-gray-500">
         <span>{new Date(post.createdAt).toLocaleDateString("en-GB", { day: "2-digit", month: "long", year: "numeric" })}</span>
-        <span>·</span>
+        <span>ï¿½</span>
         <span className="text-primary">{Array.isArray(post.tags) ? post.tags.join(", ") : post.tags}</span>
-        <span>·</span>
+        <span>ï¿½</span>
         <span className="inline-flex items-center gap-1"><HiClock size={12} /> {readingTime(post.content)}</span>
       </div>
 

@@ -17,7 +17,7 @@ export default function Footer() {
             </a>
           ))}
         </div>
-        <p className="text-xs text-gray-400 dark:text-gray-500">Copyright ©2020 All rights reserved</p>
+        <p className="text-xs text-gray-400 dark:text-gray-500">Copyright ï¿½2020 All rights reserved</p>
       </div>
     </footer>
   );

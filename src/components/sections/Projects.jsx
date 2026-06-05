@@ -12,7 +12,7 @@ export default function Projects() {
 
   return (
     <section id="projects" className="py-24 max-w-6xl mx-auto px-6">
-      <SectionTitle label="Work" title="Selected projects." subtitle="A few things I have built — from side projects to production apps." />
+      <SectionTitle label="Work" title="Selected projects." subtitle="A few things I have built ï¿½ from side projects to production apps." />
       <div className="flex flex-wrap gap-2 mb-10">
         {tags.map(tag => (
           <button key={tag} onClick={() => setFilter(tag)}

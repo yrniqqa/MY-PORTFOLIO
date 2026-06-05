@@ -33,7 +33,7 @@ export default function Home() {
   return (
     <div className="space-y-12 page-enter">
       <Helmet>
-        <title>Hagenimana Abraham — Full Stack Developer</title>
+        <title>Hagenimana Abraham ï¿½ Full Stack Developer</title>
         <meta name="description" content="Full Stack Developer based in Kigali, Rwanda." />
       </Helmet>
 
@@ -42,7 +42,7 @@ export default function Home() {
         <div className="flex-1">
           <p className="text-primary font-semibold text-sm tracking-widest uppercase mb-2">Available for work</p>
           <h1 className="text-3xl font-bold text-gray-900 dark:text-white leading-snug mb-4">
-            Hi, I am Hagenimana Abraham —{" "}
+            Hi, I am Hagenimana Abraham ï¿½{" "}
             <span className="text-primary">Full Stack Developer</span>
           </h1>
           <p className="text-gray-500 dark:text-gray-400 leading-relaxed mb-6 max-w-xl">
